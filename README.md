@@ -2,6 +2,10 @@
 
 # Laravel Rust Customer.io
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-customer-io?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-customer-io/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-customer-io/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-customer-io/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-customer-io?style=flat-square)](LICENSE.md)
+
 [Customer.io](https://customer.io) client for [Laravel for Rust](https://laravel.com/rust): the Track API (identify, events, delete) and the App API (customer attributes, campaigns, transactional email). Built on the framework's HTTP client — `laravel::http::client::fake()` works in your tests.
 
 Rust port of [jeffersongoncalves/laravel-customer-io](https://github.com/jeffersongoncalves/laravel-customer-io).
