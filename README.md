@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-customer-io](https://github.com/jeffers
 
 ```toml
 [dependencies]
-laravel-rust-customer-io = "0.2"
+jeffersongoncalves-laravel-rust-customer-io = "0.2"
 ```
 
 ```rust

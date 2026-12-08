@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-customer-io"
+name = "jeffersongoncalves-laravel-rust-customer-io"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Customer.io client for Laravel for Rust: Track API (identify, eve
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-customer-io"
 keywords = ["laravel", "customer-io", "email", "marketing-automation", "api-client"]
+
+[lib]
+name = "laravel_rust_customer_io"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
