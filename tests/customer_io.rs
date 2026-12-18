@@ -90,8 +90,10 @@ async fn error_message_from_meta_then_errors() {
 
 #[tokio::test]
 async fn provider_reads_the_environment() {
-    let mut env = Env::default();
-    env.set(vec![("CUSTOMERIO_APP_KEY".into(), "env_app".into())]);
+    let env = Env::from_iter::<Vec<(String, String)>>(vec![(
+        "CUSTOMERIO_APP_KEY".into(),
+        "env_app".into(),
+    )]);
     let app = Application::configure()
         .replace_env(env)
         .with_providers(|providers| {
